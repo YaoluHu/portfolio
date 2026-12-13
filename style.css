@@ -1,0 +1,280 @@
+:root {
+    --navy: #0f2442;
+    --light: #dcebfa;
+    --ink: #172b4d;
+    --blue: #2563eb
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px
+}
+
+body {
+    background: var(--navy);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    padding-top: 90px
+}
+
+.navbar {
+    background: var(--light);
+    box-shadow: 0 3px 15px #0002
+}
+
+.navbar-brand,
+.nav-link {
+    color: var(--ink)
+}
+
+.nav-link {
+    font-size: .9rem;
+    border-radius: 6px;
+    transition: background .2s, color .2s
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #b8d5f3;
+    color: #12366a
+}
+
+.panel {
+    background: white;
+    border-radius: 18px;
+    padding: clamp(22px, 4vw, 55px);
+    margin-bottom: 26px;
+    box-shadow: 0 8px 24px #0002;
+    scroll-margin-top: 10px
+}
+
+.hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4.4rem);
+    font-weight: 800;
+    letter-spacing: -.04em
+}
+
+.hero-role {
+    font-size: 1.45rem
+}
+
+.panel>h2 {
+    font-weight: 750;
+    margin-bottom: 25px
+}
+
+.panel>h2:after {
+    content: '';
+    display: block;
+    width: 48px;
+    height: 4px;
+    background: var(--blue);
+    margin-top: 10px;
+    border-radius: 4px
+}
+
+h3 {
+    font-size: 1.2rem;
+    font-weight: 700
+}
+
+.eyebrow {
+    font-size: .8rem;
+    letter-spacing: .1em;
+    color: #2056b3;
+    font-weight: 700
+}
+
+.portrait {
+    width: 100%;
+    aspect-ratio: 4/4;
+    object-fit: cover;
+    border-radius: 16px;
+    background: var(--light)
+}
+
+.btn {
+    transition: background-color .2s, color .2s, box-shadow .2s;
+    font-weight: 600
+}
+
+.btn-primary {
+    background: var(--blue);
+    border-color: var(--blue)
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+    background: #163b73;
+    border-color: #163b73
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary[aria-pressed=true] {
+    background: #163b73;
+    color: white;
+    border-color: #163b73
+}
+
+.btn-secondary:hover,
+.btn-close:hover,
+.navbar-toggler:hover {
+    background-color: #b8d5f3;
+    color: #172b4d
+}
+
+.subheading {
+    margin-top: 30px
+}
+
+.skill {
+    margin: 14px 0
+}
+
+.skill strong {
+    color: #2056b3
+}
+
+.progress {
+    height: 10px;
+    background: #e2e8f0
+}
+
+.progress-bar {
+    background: var(--blue);
+    transition: width 1s ease
+}
+
+.card {
+    border-color: #dce5ef;
+    overflow: hidden;
+    transition: box-shadow .2s
+}
+
+.card:hover {
+    box-shadow: 0 8px 22px #172b4d20
+}
+
+.card-img-top {
+    aspect-ratio: 16/10;
+    object-fit: cover
+}
+
+.timeline {
+    border-left: 3px solid #b8d5f3;
+    padding-left: 25px
+}
+
+.timeline article {
+    position: relative;
+    padding-bottom: 22px
+}
+
+.timeline article:before {
+    content: '';
+    position: absolute;
+    left: -34px;
+    top: 8px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--blue);
+    border: 3px solid white
+}
+
+.timeline article:last-child {
+    padding-bottom: 0
+}
+
+footer {
+    color: var(--light)
+}
+
+.back-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1020
+}
+
+.skip {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    background: white;
+    padding: 10px
+}
+
+.accordion-button:hover {
+    background: var(--light)
+}
+
+@media(max-width:1199px) {
+    .navbar-collapse {
+        max-height: 75vh;
+        overflow: auto
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important
+    }
+}
+
+#projectGrid .card-img-top {
+    cursor: zoom-in;
+    transition: filter 0.3s ease;
+}
+
+#projectGrid .card-img-top:hover {
+    filter: brightness(0.85);
+}
+
+#fullProjectImage {
+    max-height: 75vh;
+    width: auto;
+    object-fit: contain;
+}
+
+.social-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #172B4D;
+    background-color: #DCEBFA;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: #2563EB;
+    color: white;
+    transform: translateY(-4px);
+}
+
+.location-map iframe {
+    width: 100%;
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
